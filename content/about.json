@@ -1,0 +1,49 @@
+{
+  "title": "AI Clothes Changer和ai Clothes Swap：换装测试方法",
+  "description": "了解浏览器如何贴合服装，以及怎样检查换装图里的领口、衣袖和遮挡边界。",
+  "h1": "换装测试方法",
+  "heroText": "这项工具适合想预看单件衣服上身效果的人，例如在敲定商品图前先核对衣服轮廓。",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "method",
+      "title": "照片怎样合成",
+      "body": "免费换装采用本地处理：浏览器把单件服装参考图贴合到人物照片上，导出原人物的换装图；如果浏览器无法读取其中一张照片，就不能完成合成。"
+    },
+    {
+      "id": "review",
+      "title": "怎样检查结果",
+      "body": "参照首页的[换装示例](/)核对合成图。",
+      "steps": [
+        {
+          "title": "先看衣服轮廓",
+          "body": "检查领口和肩线是否与原图中的人物对齐。"
+        },
+        {
+          "title": "再看遮挡边缘",
+          "body": "检查服装遮挡处。例如手臂横在胸前时，衣服不应盖到手臂上。"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "不替你搭配",
+      "body": "工具不会推荐整套穿搭，也不会替你从衣柜里挑衣服。"
+    },
+    {
+      "id": "operator",
+      "title": "谁在运营",
+      "body": "本站是由站主运营的独立网站。如果你发现衣服边缘反复错位，可通过[联系支持](/contact/)说明出现问题的部位。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "换装测试方法",
+    "mainEntityOfPage": "https://site.example/about/",
+    "author": {
+      "@type": "Organization",
+      "name": "AI Clothes Changer和ai Clothes Swap"
+    }
+  }
+}

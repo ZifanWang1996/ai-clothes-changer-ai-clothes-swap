@@ -1,0 +1,794 @@
+{
+  "title": "双图换装工具",
+  "description": "用人物照片和服装参考图做换装，在浏览器内审图和导出。",
+  "brandName": "AI Clothes Changer和ai Clothes Swap",
+  "domain": "ai-clothes-changer-ai-clothes-swap.shipsite-preview.dev",
+  "language": "zh",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "AI Clothes Changer和ai Clothes Swap：免费双图换装",
+      "description": "AI Clothes Changer和ai Clothes Swap 用人物照片和单件服装参考图做免费本机换装，可对照原图并下载图片。",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "开始换装",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "c4a22f4a2608cbdbd79c023c970d392c305cb746084c91b7058ee548510b00c0",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:7c72e400ca1c7ea130ec572a1315a5d67257832fb47230f2b0559c9c61062044",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "AI Clothes Changer和ai Clothes Swap：AI换装价格",
+      "description": "查看 AI 换装价格，选择免费本机贴合，或订阅上新、店铺套餐做单件服装的云端补绘。",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "换装价格",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "0b226119606639b05144e310f5aae1d8b7281f0749f2ccc95a9e1029a0435e60",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:a0ae5126c2346036c9422a4caffd2deb491cabe6695889789c1bf0804b3efd4a",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "AI Clothes Changer和ai Clothes Swap：换装测试方法",
+      "description": "了解浏览器如何贴合服装，以及怎样检查换装图里的领口、衣袖和遮挡边界。",
+      "index": false,
+      "canonical": "/about/",
+      "navLabel": "测试方法",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/about/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "bef5198d04a36eefaa42f6b296213807f9b53aad6d078c46d041fab91a5530c0",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:20689b96397e0080712aee26c95f2843d3b52cc1d79b9930cc1fbb6c37e5f564",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "AI Clothes Changer和ai Clothes Swap：联系换装支持",
+      "description": "通过站内表单反馈换装异常、功能建议、订阅扣款或照片隐私问题。",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "联系支持",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "fc9db9d2da8eb0c7f649b219f328646c63b544fd011bfa4d576e0cffbc35e205",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:8f58b1cd21178ddba4a1cc231111b82a6504a4a08b384b0fae4d0c05366f9a49",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "AI Clothes Changer和ai Clothes Swap：照片隐私说明",
+      "description": "区分免费换装与付费云端生成的照片去向，了解联系支持时需要提供哪些资料。",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "隐私说明",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "6af0d4af077a07e0b7dc4e5b9f3325fb43219d5d560a4729ce3bccbc972c53ff",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:ddc16c21670bd76e0b10a2c8b2837bd2fe67075ba23972a21c16608b8fe1006a",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "AI Clothes Changer和ai Clothes Swap：换装服务条款",
+      "description": "了解换装素材的使用权限、发布合成图的注意事项和付费额度用完后的选择。",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "服务条款",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "7d5c14f65f5445be9ab7ee842c6afd5e4098e5931e2cd6b7d32d0c67666c83db",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:d6dee42b756c57bf88d895a585ca4fb7edbfb1961b1b9113bcc70466467fcbd4",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "AI Clothes Changer和ai Clothes Swap：浏览器存储说明",
+      "description": "了解换装照片在哪里处理，以及清除浏览器站点数据会影响什么。",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "AI Clothes Changer和ai Clothes Swap：浏览器存储说明",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "02f8ba7ef2ada6c5148f536e2840497700d4bd3127f062d7404b50d7eb4f7c55",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:18c1a0375a76a493e5f75833953fb6539f581290ef742b89dde81c55be78a52c",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "AI Clothes Changer和ai Clothes Swap：退款政策",
+      "description": "查看未交付服务的退款原则，了解如何提交扣款或生成问题。",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "AI Clothes Changer和ai Clothes Swap：退款政策",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "e3d9152d0c215903425442cf18a481031158cf5510093c1cdae4d892ab894762",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:62f000464586e7761434b409f3f52f85cf26edcc167537b2086d3a83be1cbb84",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    }
+  ],
+  "nav": [
+    {
+      "label": "开始换装",
+      "href": "/"
+    },
+    {
+      "label": "换装价格",
+      "href": "/pricing/"
+    }
+  ],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+    "background": "#f4c9cf",
+    "surface": "#f8fafa",
+    "text": "#252129",
+    "accent": "#951a38",
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "navigationModel": "桌面左标志与紧邻导航，账户靠右；窄屏使用套件单菜单，标名换行不截断，标志和菜单各占独立布局空间，关闭归还焦点。",
+    "radiusFamily": "边框 10，内控件 6",
+    "buttonGeometry": "套件标准矩形触区",
+    "sectionSequence": [
+      "tool",
+      "inputs",
+      "examples",
+      "limitations",
+      "closing"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "成图入位淡入，不让布局追赶动画"
+    ],
+    "typeScale": 1.21,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 72,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#f4c9cf",
+      "surface": "#f8fafa",
+      "text": "#252129",
+      "accent": "#951a38",
+      "secondary": "#702139",
+      "gradient": {
+        "angle": 150,
+        "from": "#e9b4bd",
+        "to": "#d895a2"
+      },
+      "font": "'Sarasa Gothic SC', 'Microsoft YaHei', sans-serif",
+      "headingFont": "'LXGW WenKai TC', 'Microsoft YaHei', sans-serif"
+    },
+    "variantDefaults": {
+      "tool": "人物坐标固定，成功后同一幅面来回翻看原图和成图"
+    },
+    "aestheticDirection": "绯色对缝校样",
+    "customDialect": {
+      "space": {
+        "related": 0.9,
+        "group": 1,
+        "section": 1
+      },
+      "textureOpacity": 0
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "换的是衣服，不是人",
+      "lede": "把指定上装贴合到原人物照片上，审图后保存。"
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "tool",
+          "emphasis": "lead",
+          "capability": "local-fit"
+        },
+        {
+          "type": "hero",
+          "variant": "套件 HeroTool，标题与工具一体，导语移到工具后"
+        },
+        {
+          "type": "steps",
+          "source": "inputs"
+        },
+        {
+          "type": "group",
+          "variant": "审图文字与单个示意并读",
+          "children": [
+            {
+              "type": "prose",
+              "source": "examples"
+            },
+            {
+              "type": "media",
+              "source": "examples"
+            }
+          ]
+        },
+        {
+          "type": "rail",
+          "children": [
+            {
+              "type": "prose",
+              "source": "limitations"
+            },
+            {
+              "type": "faq"
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "source": "closing"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "cards",
+            "variant": "套件套餐卡与月年切换，单选周期生效",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "source": "comparison",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/about/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "method"
+          },
+          {
+            "type": "steps",
+            "source": "review"
+          },
+          {
+            "type": "prose",
+            "source": "scope"
+          },
+          {
+            "type": "prose",
+            "source": "operator"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "actions",
+            "variant": "真实站内 data-shipsite-contact 表单与提交状态",
+            "source": "message"
+          },
+          {
+            "type": "prose",
+            "source": "expectations"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "photo-handling"
+          },
+          {
+            "type": "prose",
+            "source": "support-data"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "materials"
+          },
+          {
+            "type": "prose",
+            "source": "results"
+          },
+          {
+            "type": "prose",
+            "source": "subscription"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "browser-settings"
+          },
+          {
+            "type": "prose",
+            "source": "billing"
+          },
+          {
+            "type": "prose",
+            "source": "operator"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "request"
+          },
+          {
+            "type": "prose",
+            "source": "plans"
+          },
+          {
+            "type": "prose",
+            "source": "free-option"
+          },
+          {
+            "type": "prose",
+            "source": "operator"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "tool",
+            "emphasis": "lead",
+            "capability": "local-fit"
+          },
+          {
+            "type": "hero",
+            "variant": "套件 HeroTool，标题与工具一体，导语移到工具后"
+          },
+          {
+            "type": "steps",
+            "source": "inputs"
+          },
+          {
+            "type": "group",
+            "variant": "审图文字与单个示意并读",
+            "children": [
+              {
+                "type": "prose",
+                "source": "examples"
+              },
+              {
+                "type": "media",
+                "source": "examples"
+              }
+            ]
+          },
+          {
+            "type": "rail",
+            "children": [
+              {
+                "type": "prose",
+                "source": "limitations"
+              },
+              {
+                "type": "faq"
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "source": "closing"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [],
+  "toolSpecs": [
+    {
+      "id": "local-fit",
+      "title": "双图换装",
+      "jtbd": "将一张人物照片和一张单件服装参考图在浏览器内贴合成原人物穿上参考服装的图片并导出。",
+      "inputs": [
+        {
+          "id": "person",
+          "kind": "file",
+          "label": "人物照片",
+          "required": true,
+          "typical": {
+            "kind": "photo",
+            "profile": "正面上半身手机 JPEG，约 12 百万像素"
+          }
+        },
+        {
+          "id": "garment",
+          "kind": "file",
+          "label": "单件上装参考图",
+          "required": true,
+          "typical": {
+            "kind": "photo",
+            "profile": "背景清楚的平铺上装 JPEG 或 PNG，约 3000 像素长边"
+          }
+        }
+      ],
+      "output": {
+        "label": "换装图",
+        "description": "由遮罩、肩腰定位和网格形变生成同一人物的合成图，非替换区域保留，带原图对照及可下载的全图 PNG；小图自动定位不可用时支持手调。成功时输出区 data-tool-output 含换装完成。"
+      },
+      "acceptance": [
+        {
+          "id": "fit-export",
+          "given": {},
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "换装完成"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait-for",
+              "target": "[data-tool-output]",
+              "attr": "data-state",
+              "value": "success",
+              "timeoutMs": 8000
+            },
+            {
+              "do": "download",
+              "target": "下载换装图",
+              "type": "png"
+            }
+          ],
+          "files": {
+            "person": {
+              "name": "test-person.svg",
+              "mimeType": "image/svg+xml",
+              "base64": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCI+PHBhdGggZmlsbD0iIzk0NzA1YyIgZD0iTTAgMGg2NHY2NEgweiIvPjxjaXJjbGUgZmlsbD0iI2ZmY2FhYyIgY3g9IjMyIiBjeT0iMTMiIHI9IjkiLz48cGF0aCBmaWxsPSIjMjA0MDVhIiBkPSJNMjIgMjVoMjBsMTAgOS03IDktNS0zdjIySDI0VjQwbC01IDMtNy05eiIvPjwvc3ZnPg=="
+            },
+            "garment": {
+              "name": "test-garment.svg",
+              "mimeType": "image/svg+xml",
+              "base64": "PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGg2NHY2NEgweiIvPjxwYXRoIGZpbGw9IiNjNjM4NGUiIGQ9Ik0yMiAxMnExMCAxMCAyMCAwbDE2IDEyLTkgMTMtNy00djIzSDIyVjMzbC03IDQtOS0xM3oiLz48L3N2Zz4="
+            }
+          }
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "本机线程用遮罩和网格形变，不上传、不调用密钥；不发送文件名或像素，替换和离页释放对象链接。技术夹具以隔离图像解码，不插入文档。"
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "将一张人物照片和一张单件服装参考图在浏览器内贴合成原人物穿上参考服装的图片并导出。"
+    ],
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "live_payment_keys"
+    ]
+  },
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
+  "demandSelectionHash": "2851c3235775397f767911003db579e1452d39013ac83089a725e02c61907bf6",
+  "assetPlan": [],
+  "recipeCss": ":root{--background:#F4C9CF;--surface:#F8FAFA;--surface-alt:#EDE4E8;--text:#252129;--accent:#951A38;--on-accent:#FFFFFF;--line:#60545B;--radius:10px}body{background:var(--background);color:var(--text);font-family:'Sarasa Gothic SC','Microsoft YaHei',sans-serif;line-height:1.8;overflow-wrap:anywhere}h1,h2,h3{font-family:'LXGW WenKai TC','Microsoft YaHei',sans-serif;font-weight:600;letter-spacing:normal;text-wrap:balance}p{text-wrap:pretty}.ss-tool,.ss-header{background:var(--surface);border:0}.ss-brand{white-space:normal;overflow-wrap:anywhere}.ss-drop{background:var(--surface-alt);border:2px dashed var(--line);border-radius:6px}.ss-primary{background:var(--accent);color:var(--on-accent);border-radius:6px}.ss-primary:hover{background:#801630}.ss-primary:active{background:#651327}.ss-primary:disabled,.ss-primary[aria-disabled=true]{background:#E8BCC7;color:#702139}.ss-secondary,.ss-drop-choose,input:not([type=file]):not([type=range]),textarea,select{border:2px solid var(--line);color:var(--text);background:var(--surface);border-radius:6px}.ss-secondary:hover,.ss-drop-choose:hover,input:not([type=file]):hover,textarea:hover,select:hover{background-color:#E5D4DE}.ss-secondary:active,.ss-drop-choose:active{background-color:#D5BDC9}.ss-secondary:disabled,.ss-drop-file:disabled+.ss-drop-choose,input:not([type=file]):disabled,select:disabled,textarea:disabled{background-color:#EBE7E9;color:#695D64}.ss-drop[data-drag-over=true]{outline:2px solid var(--accent);outline-offset:-4px;background:#E5D4DE}.ss-drop:focus-within .ss-drop-choose,:focus-visible{outline:2px solid #702139;outline-offset:3px}input[type=range]{accent-color:var(--accent)}select{appearance:none}progress{appearance:none;-webkit-appearance:none;background:#EDE4E8;border:0;border-radius:6px;color:var(--accent)}progress::-webkit-progress-bar{background:#EDE4E8;border-radius:6px}progress::-webkit-progress-value{background:var(--accent);border-radius:6px}progress::-moz-progress-bar{background:var(--accent);border-radius:6px}progress:indeterminate{background:#E8BCC7}progress:indeterminate::-webkit-progress-bar{background:#E8BCC7}a{text-underline-offset:.2em}a:hover,summary:hover{color:#702139}[data-tool-output][data-state=success] img{animation:fit-arrive 160ms ease-out}@keyframes fit-arrive{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){[data-tool-output][data-state=success] img{animation:none}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "local-fit"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Sarasa+Gothic+SC:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&display=swap"
+  ],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "换装与支持",
+      "links": [
+        {
+          "label": "开始换装",
+          "href": "/"
+        },
+        {
+          "label": "换装价格",
+          "href": "/pricing/"
+        },
+        {
+          "label": "测试方法",
+          "href": "/about/"
+        },
+        {
+          "label": "联系支持",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "站点规则",
+      "links": [
+        {
+          "label": "隐私说明",
+          "href": "/privacy/"
+        },
+        {
+          "label": "服务条款",
+          "href": "/terms/"
+        },
+        {
+          "label": "浏览器存储说明",
+          "href": "/cookies/"
+        },
+        {
+          "label": "退款政策",
+          "href": "/refund/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "换装图是合成效果，请以实物为准。"
+}
