@@ -18,7 +18,7 @@
 /** Every string the site's code uses, in the primary language. */
 const primary = {
  fitMonth:"月付",fitYear:"年付",fitClosed:"暂未开放订阅",fitReturn:"回到双图换装",fitEmail:"回复邮箱",fitMsg:"留言内容",fitSent:"留言已保存。",fitFail:"留言未保存，请重试。",fitSend:"发送留言",fitSending:"正在保存…",
- fitLogin:"登录",fitSoon:"登录暂未开放",fitLogout:"退出登录",fitAccount:"账户",fitUpgrade:"升级",fitManage:"管理订阅",fitExample:"换装示例：印花短袖",fitTry:"试调示例肩宽",fitSource:"服装原图",fitPerson:"选择人物照片",fitTop:"选择服装参考图",fitRead:"读取中…",fitReplace:"更换图片",fitBad:"无法读取，请选择有效图片。",fitBoth:"选择两张照片",fitNeed:"请先在这里添加照片。",fitChunk:"组件未能加载，请检查网络后重试。",fitChoose:"选择文件",fitMore:"高级校正",fitFields:"肩部中心,肩线高度,肩宽,衣长,下摆宽度,倾斜,去背景容差",fitStages:"定位肩线,提取服装,生成换装图",fitReset:"恢复默认",fitRun:"开始换装",fitDone:"换装完成",fitSave:"下载换装图",fitBefore:"人物原图",fitAfter:"换装图",fitHint:"正面半身照搭配纯色背景的单件上装，免费在本机处理。",fitError:"合成失败，照片仍在。请重试。",fitMenu:"菜单",fitSkip:"跳到正文",fitBrand:"AI Clothes Changer",
+ fitLogin:"登录",fitSoon:"登录暂未开放",fitLogout:"退出登录",fitAccount:"账户",fitUpgrade:"升级",fitManage:"管理订阅",fitLoadDemo:"载入示例照片",fitCredit:"图片来源：Unsplash License（允许商业使用与改编）",fitExample:"换装示例：印花短袖",fitTry:"试调示例肩宽",fitSource:"服装原图",fitPerson:"选择人物照片",fitTop:"选择服装参考图",fitRead:"读取中…",fitReplace:"更换图片",fitBad:"无法读取，请选择有效图片。",fitBoth:"选择两张照片",fitNeed:"请先在这里添加照片。",fitChunk:"组件未能加载，请检查网络后重试。",fitChoose:"选择文件",fitMore:"高级校正",fitFields:"肩部中心,肩线高度,肩宽,衣长,下摆宽度,倾斜,去背景容差",fitStages:"定位肩线,提取服装,生成换装图",fitReset:"恢复默认",fitRun:"开始换装",fitDone:"换装完成",fitSave:"下载换装图",fitBefore:"人物原图",fitAfter:"换装图",fitHint:"正面半身照搭配纯色背景的单件上装，免费在本机处理。",fitError:"合成失败，照片仍在。请重试。",fitMenu:"菜单",fitSkip:"跳到正文",fitBrand:"AI Clothes Changer",
   // toolStart: "Start",
   // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
 } satisfies Record<string, string>;

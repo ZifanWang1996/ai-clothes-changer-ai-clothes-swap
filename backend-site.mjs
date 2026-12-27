@@ -15,7 +15,7 @@ export async function api(request,env){
  const row=sent.get(ip)||{time:Date.now(),count:0};sent.set(ip,row);if(++row.count>6)return fail(429)
  await env.DB.prepare('INSERT INTO shipsite_contact_messages VALUES(?,?,?,?)').bind('msg_'+id,'/contact/',JSON.stringify({name,email,message}),now).run()
  }else if(pathname==='/api/_site/events'){
- if(!['page_view','task_start','task_complete','task_error','price_view','cta_click','download','paywall_shown'].includes(data.name))return fail()
+ if(!['page_view','file_selected','file_ready','task_start','task_complete','task_error','price_view','cta_click','download','export','stylesheet_error','stylesheet_recovered','paywall_shown'].includes(data.name))return fail()
  const props={};for(const k of ['retry','probe','site_version_id','tool','capability','operation','reason','moment','offer','variant','experiment','product','tier','error'])if(data.props?.[k]!=null)props[k]=data.props[k]
  await env.DB.prepare('INSERT INTO shipsite_events VALUES(?,?,?,?,?,?)').bind(id,data.name,String(data.path||'/').split('?')[0],JSON.stringify(props),now,'').run()
  }else return fail(404)

@@ -11,6 +11,12 @@ export default function Fitting({u}:{u:UiStrings}){
  useEffect(()=>{const failed=()=>warn(u.fitChunk);window.addEventListener('tool-load-error',failed);return()=>{window.removeEventListener('tool-load-error',failed);urls.current.forEach(free)}},[u])
  const names=[u.fitPerson,u.fitTop],reading=info.includes(u.fitRead),missing=pics.findIndex(p=>!p)
  async function load(i:number,file?:File){if(!file||step)return;const id=++generations.current[i],url=URL.createObjectURL(file);urls.current.add(url);const note=(v:string)=>setInfo(a=>a.map((x,j)=>i===j?v:x));note(u.fitRead);warn('');try{const p=await decode(url);if(id!==generations.current[i])return free(url);free(pics[i]?.src);setPics(a=>a.map((v,j)=>i===j?p:v));note('');free(result);show('');if(!i)set(initial)}catch{free(url);if(id===generations.current[i])note(u.fitBad)}}
+ async function demo(){
+ if(step||reading||pics.some(Boolean))return
+ const ids=generations.current.map((_,i)=>++generations.current[i]);setInfo([u.fitRead,u.fitRead]);warn('')
+ try{const pair=await Promise.all(['/model.jpg','/shirt.jpg'].map(decode));if(ids.every((id,i)=>id===generations.current[i])){setPics(pair);set({...initial,y:30,width:59,height:54,waist:105,threshold:10})}}
+ catch{warn(u.fitError)}finally{setInfo(a=>a.map((v,i)=>ids[i]===generations.current[i]?'':v))}
+ }
  async function run(){if(step||reading)return;if(missing>=0){setInfo(a=>a.map((v,i)=>missing===i?v||u.fitNeed:v));document.getElementById(missing?'garment':'person')?.focus();return}warn('');progress(1);if(more.current)more.current.open=false;try{const url=await compose(pics[0]!,pics[1]!,f,progress);urls.current.add(url);free(result);show(url)}catch{warn(u.fitError)}finally{progress(0)}}
  return <div id="tool" className={'studio'+(result?' finished':'')} data-tool="local-fit" data-capability="local-fit" data-operation="local-fit" data-state={step?'working':error?'error':result?'success':'idle'}>
  <div className="pair">{['person','garment'].map((key,i)=><div key={key}><label className={'slot'+(drag===i?' over':'')} onDragOver={e=>{e.preventDefault();setDrag(i)}} onDragLeave={()=>setDrag(-1)} onDrop={e=>{e.preventDefault();setDrag(-1);load(i,e.dataTransfer.files[0])}}>
@@ -21,6 +27,7 @@ export default function Fitting({u}:{u:UiStrings}){
  <PrimaryAction data-tool-primary aria-disabled={missing>=0||!!step||reading} onClick={run}>{step?u.fitStages.split(',')[step-1]:reading?u.fitRead:!pics.some(Boolean)?u.fitBoth:missing>=0?names[missing]:u.fitRun}</PrimaryAction>
  {step>0&&<progress value={step} max={3} aria-label={u.fitRun}/>}{error&&<p role="alert">{error}</p>}
  {result?<div data-tool-output data-state="success"><strong>{u.fitDone}</strong> <a className="save" href={result} download="clothes.png">{u.fitSave}</a><div className="pair">{[pics[0]!.src,result].map((src,i)=><figure key={src}><img src={src} alt={i?u.fitAfter:u.fitBefore}/><figcaption>{i?u.fitAfter:u.fitBefore}</figcaption></figure>)}</div></div>:<p>{u.fitHint}</p>}
+ <div data-shipsite-sample className="try-pair">{!pics.some(Boolean)&&<button data-shipsite-example disabled={reading} onClick={demo}>{u.fitLoadDemo}</button>} <small data-shipsite-example-credit><a href="https://images.unsplash.com/photo-1527719327859-c6ce80353573?w=900">{u.fitBefore}</a> / <a href="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=900">{u.fitSource}</a> <a href="https://unsplash.com/license">{u.fitCredit}</a></small></div>
  </div>
 }
 
