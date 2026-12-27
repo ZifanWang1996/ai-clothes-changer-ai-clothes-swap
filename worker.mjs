@@ -1,3 +1,6 @@
+import {handleShipsiteAuth} from "./lib/shipsite-auth.mjs";
+import {handleShipsiteRelay} from "./lib/shipsite-relay.mjs";
+import {api} from "./backend-site.mjs";
 // CSP script-src (CSP_SCRIPT_SRC wrangler var):
 //   unset / anything else -> no script-src of either kind (the default). The
 //                            enforced header still carries base-uri,
@@ -160,7 +163,7 @@ export default {
   async fetch(request, env) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
-    const response = await env.ASSETS.fetch(request);
+    const response = await handleShipsiteRelay(request,env) || await handleShipsiteAuth(request,env) || (new URL(request.url).pathname.startsWith("/api/") ? await siteApi(request,env) : await env.ASSETS.fetch(request));
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);
@@ -205,3 +208,9 @@ export default {
     return new Response(response.body, { status, statusText: status === response.status ? response.statusText : "Permanent Redirect", headers });
   },
 };
+async function siteApi(request,env){
+ const {pathname}=new URL(request.url);
+ if(pathname==='/api/auth/config')return Response.json({enabled:false,ready:false,google:false},{headers:{'Cache-Control':'no-store'}});
+ if(pathname==='/api/auth/me')return Response.json({user:null,authenticated:false},{headers:{'Cache-Control':'no-store'}});
+ return await api(request,env) || Response.json({ok:false},{status:404});
+}
