@@ -1,7 +1,7 @@
 {
   "title": "双图换装工具",
   "description": "用人物照片和服装参考图做换装，在浏览器内审图和导出。",
-  "brandName": "AI Clothes Changer和ai Clothes Swap",
+  "brandName": "AI Clothes Changer",
   "domain": "ai-clothes-changer-ai-clothes-swap.shipsite-preview.dev",
   "language": "zh",
   "locales": [],
@@ -9,8 +9,8 @@
     {
       "path": "/",
       "contentKey": "home",
-      "title": "AI Clothes Changer和ai Clothes Swap：免费双图换装",
-      "description": "AI Clothes Changer和ai Clothes Swap 用人物照片和单件服装参考图做免费本机换装，可对照原图并下载图片。",
+      "title": "AI Clothes Changer：免费本机双图试穿预览",
+      "description": "AI Clothes Changer 用人物照片和单件服装参考图做免费本机换装，可对照原图并下载图片。",
       "index": true,
       "canonical": "/",
       "navLabel": "开始换装",
@@ -47,7 +47,7 @@
     {
       "path": "/pricing/",
       "contentKey": "pricing",
-      "title": "AI Clothes Changer和ai Clothes Swap：AI换装价格",
+      "title": "AI Clothes Changer：AI换装价格",
       "description": "查看 AI 换装价格，选择免费本机贴合，或订阅上新、店铺套餐做单件服装的云端补绘。",
       "index": true,
       "canonical": "/pricing/",
@@ -76,7 +76,7 @@
     {
       "path": "/about/",
       "contentKey": "about",
-      "title": "AI Clothes Changer和ai Clothes Swap：换装测试方法",
+      "title": "AI Clothes Changer：换装测试方法",
       "description": "了解浏览器如何贴合服装，以及怎样检查换装图里的领口、衣袖和遮挡边界。",
       "index": false,
       "canonical": "/about/",
@@ -104,7 +104,7 @@
     {
       "path": "/contact/",
       "contentKey": "contact",
-      "title": "AI Clothes Changer和ai Clothes Swap：联系换装支持",
+      "title": "AI Clothes Changer：联系换装支持",
       "description": "通过站内表单反馈换装异常、功能建议、订阅扣款或照片隐私问题。",
       "index": false,
       "canonical": "/contact/",
@@ -132,7 +132,7 @@
     {
       "path": "/privacy/",
       "contentKey": "privacy",
-      "title": "AI Clothes Changer和ai Clothes Swap：照片隐私说明",
+      "title": "AI Clothes Changer：照片隐私说明",
       "description": "区分免费换装与付费云端生成的照片去向，了解联系支持时需要提供哪些资料。",
       "index": false,
       "canonical": "/privacy/",
@@ -160,7 +160,7 @@
     {
       "path": "/terms/",
       "contentKey": "terms",
-      "title": "AI Clothes Changer和ai Clothes Swap：换装服务条款",
+      "title": "AI Clothes Changer：换装服务条款",
       "description": "了解换装素材的使用权限、发布合成图的注意事项和付费额度用完后的选择。",
       "index": false,
       "canonical": "/terms/",
@@ -188,11 +188,11 @@
     {
       "path": "/cookies/",
       "contentKey": "cookies",
-      "title": "AI Clothes Changer和ai Clothes Swap：浏览器存储说明",
+      "title": "AI Clothes Changer：浏览器存储说明",
       "description": "了解换装照片在哪里处理，以及清除浏览器站点数据会影响什么。",
       "index": false,
       "canonical": "/cookies/",
-      "navLabel": "AI Clothes Changer和ai Clothes Swap：浏览器存储说明",
+      "navLabel": "AI Clothes Changer：浏览器存储说明",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "routeCompositionRequired": true,
@@ -215,11 +215,11 @@
     {
       "path": "/refund/",
       "contentKey": "refund",
-      "title": "AI Clothes Changer和ai Clothes Swap：退款政策",
+      "title": "AI Clothes Changer：退款政策",
       "description": "查看未交付服务的退款原则，了解如何提交扣款或生成问题。",
       "index": false,
       "canonical": "/refund/",
-      "navLabel": "AI Clothes Changer和ai Clothes Swap：退款政策",
+      "navLabel": "AI Clothes Changer：退款政策",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "routeCompositionRequired": true,

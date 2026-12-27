@@ -1,5 +1,5 @@
 {
-  "title": "AI Clothes Changer和ai Clothes Swap：联系换装支持",
+  "title": "AI Clothes Changer：联系换装支持",
   "description": "通过站内表单反馈换装异常、功能建议、订阅扣款或照片隐私问题。",
   "h1": "联系支持",
   "heroText": "请用本页表单给站主留言，填写可收信的邮箱，方便回复或补问。",
@@ -41,7 +41,7 @@
     "mainEntityOfPage": "https://site.example/contact/",
     "author": {
       "@type": "Organization",
-      "name": "AI Clothes Changer和ai Clothes Swap"
+      "name": "AI Clothes Changer"
     }
   }
 }

@@ -1,8 +1,8 @@
 {
-  "title": "AI Clothes Changer和ai Clothes Swap：免费双图换装",
-  "description": "AI Clothes Changer和ai Clothes Swap 用人物照片和单件服装参考图做免费本机换装，可对照原图并下载图片。",
-  "h1": "AI Clothes Changer和ai-clothes-swap：双图换装",
-  "heroText": "用 AI Clothes Changer和ai Clothes Swap 把指定服装贴合到原人物身上。免费本机贴合不需要登录或付费，也不设每日次数上限。本站由站长独立运营。",
+  "title": "AI Clothes Changer：免费本机双图试穿预览",
+  "description": "AI Clothes Changer 用人物照片和单件服装参考图做免费本机换装，可对照原图并下载图片。",
+  "h1": "AI Clothes Changer：本机双图试穿预览",
+  "heroText": "用 AI Clothes Changer 在本机叠合人物照与服装图，预览穿搭，不生成新人物或衣物。免费本机贴合不需要登录或付费，也不设每日次数上限。本站由站长独立运营。",
   "ctas": [],
   "sections": [
     {
@@ -118,7 +118,7 @@
     "@graph": [
       {
         "@type": "SoftwareApplication",
-        "name": "AI Clothes Changer和ai Clothes Swap",
+        "name": "AI Clothes Changer",
         "url": "https://site.example/",
         "applicationCategory": "MultimediaApplication",
         "offers": {
